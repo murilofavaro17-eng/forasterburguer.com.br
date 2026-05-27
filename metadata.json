@@ -1,0 +1,239 @@
+{
+  "title": "Foraster Burguer | Hamburgueria em BH (31) 3146-6776",
+  "url": "https://forasterburguer.com.br/",
+  "domain": "forasterburguer.com.br",
+  "folderName": "forasterburguer.com.br",
+  "charset": "UTF-8",
+  "extractedAt": "2026-05-27T20:51:49.365Z",
+  "counts": {
+    "css": 21,
+    "js": 16,
+    "images": 18,
+    "downloaded": 55,
+    "failed": 0
+  },
+  "assets": [
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/blocksy/css/global.css?ver=98940",
+      "path": "css/global.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/style.css?ver=7.0",
+      "path": "css/style.css"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Noto%20Sans:wght@400;500;600;700&family=Staatliches:wght@400&display=swap",
+      "path": "css/css2.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/static/bundle/main.min.css?ver=2.1.42",
+      "path": "css/main.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/static/bundle/elementor-frontend.min.css?ver=2.1.42",
+      "path": "css/elementor-frontend.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/static/bundle/wpforms.min.css?ver=2.1.42",
+      "path": "css/wpforms.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.49.0",
+      "path": "css/elementor-icons.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.1.1",
+      "path": "css/frontend.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/elementor/css/post-5.css?ver=1779911954",
+      "path": "css/post-5.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.1.1",
+      "path": "css/widget-heading.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/css/widget-icon-box.min.css?ver=4.1.1",
+      "path": "css/widget-icon-box.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.1.1",
+      "path": "css/widget-image.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/elementor/css/post-531.css?ver=1779911954",
+      "path": "css/post-531.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1744214461",
+      "path": "css/roboto.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1744214463",
+      "path": "css/robotoslab.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3",
+      "path": "css/fontawesome.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min.css?ver=5.15.3",
+      "path": "css/regular.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3",
+      "path": "css/brands.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3",
+      "path": "css/solid.min.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/trustindex-google-widget.css?1776887501",
+      "path": "css/trustindex-google-widget.css"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/static/bundle/non-critical-styles.min.css?ver=2.1.42",
+      "path": "css/non-critical-styles.min.css"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-PEE3DPPM3N&cx=c&gtm=4e65q0",
+      "path": "js/js.js"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-WCWV94L",
+      "path": "js/gtm.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "path": "js/jquery.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "path": "js/jquery-migrate.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/blocksy-companion/static/bundle/sticky.js?ver=2.1.42",
+      "path": "js/sticky.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/themes/blocksy/static/bundle/main.js?ver=2.1.42",
+      "path": "js/main.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.1.1",
+      "path": "js/webpack.runtime.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.1.1",
+      "path": "js/frontend-modules.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+      "path": "js/core.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.1.1",
+      "path": "js/frontend.min.js"
+    },
+    {
+      "url": "https://cdn.trustindex.io/loader.js?ver=1",
+      "path": "js/loader.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/proelements-4.0.4.2/assets/js/webpack-pro.runtime.min.js?ver=4.0.4.2",
+      "path": "js/webpack-pro.runtime.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d",
+      "path": "js/hooks.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec",
+      "path": "js/i18n.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/proelements-4.0.4.2/assets/js/frontend.min.js?ver=4.0.4.2",
+      "path": "js/frontend.min-1.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/plugins/proelements-4.0.4.2/assets/js/elements-handlers.min.js?ver=4.0.4.2",
+      "path": "js/elements-handlers.min.js"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2024/08/logo-foraster-burguer-nova.png",
+      "path": "images/logo-foraster-burguer-nova.png"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2025/04/1993.jpg",
+      "path": "images/1993.jpg"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2022/11/1965.jpg",
+      "path": "images/1965.jpg"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2022/11/DJAGNO.jpg",
+      "path": "images/DJAGNO.jpg"
+    },
+    {
+      "url": "https://cdn.trustindex.io/assets/platform/Google/icon.svg",
+      "path": "images/icon.svg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a-/ALV-UjX-tmQhPMob9mYEIZYX7J4JcKgaEgoTaHBJgj0b-uV0YC6gLbh76w=w40-h40-c-rp-mo-ba3-br100",
+      "path": "images/ALV-UjX-tmQhPMob9mYEIZYX7J4JcKgaEgoTaHBJgj0b-uV0YC6gLbh76w_w40-h40-c-rp-mo-ba3-br100.bin"
+    },
+    {
+      "url": "https://cdn.trustindex.io/assets/platform/Google/star/f.svg",
+      "path": "images/f.svg"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocJKZFivAiuC74SCJBCaPBrE6g39gNUnOeroA1lmYq4fe_iFLg=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocJKZFivAiuC74SCJBCaPBrE6g39gNUnOeroA1lmYq4fe_iFLg_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocLEzDkK-6_lIHWQPjixtkYwxdbJICXwJFtkSRYoEardCI74sA=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocLEzDkK-6_lIHWQPjixtkYwxdbJICXwJFtkSRYoEardCI74sA_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocL6gZRxRRHyFAua5zr58t5wM5omvD1WPSjjaOcg_vQJbjJTyA=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocL6gZRxRRHyFAua5zr58t5wM5omvD1WPSjjaOcg_vQJbjJTyA_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocJetrh98xbsbuu9fCI_8pvd6V4eowgpO89Z_-BOMDyAWuNJpPs=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocJetrh98xbsbuu9fCI_8pvd6V4eowgpO89Z_-BOMDyAWuNJpPs_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocKQmbNz6q44a4CHyOYtPxkHAS8mdRxXrdv73DR6EBaQfZy6fA=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocKQmbNz6q44a4CHyOYtPxkHAS8mdRxXrdv73DR6EBaQfZy6fA_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocK6nZm17Sr743Tl8B2gcthGjvp5O_Hlt8OfUbHI98q6grVvGg=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocK6nZm17Sr743Tl8B2gcthGjvp5O_Hlt8OfUbHI98q6grVvGg_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a-/ALV-UjWJd0D_6_stof3R-bbgkhVjtrpH8zMpKenh_v9u9H-qlWScRBZyig=w40-h40-c-rp-mo-ba3-br100",
+      "path": "images/ALV-UjWJd0D_6_stof3R-bbgkhVjtrpH8zMpKenh_v9u9H-qlWScRBZyig_w40-h40-c-rp-mo-ba3-br100.bin"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocJpiDcoHtXNHuzUTRPvSDaACiE5yX3l-kbWXZd0wbUYbptV=w40-h40-c-rp-mo-br100",
+      "path": "images/ACg8ocJpiDcoHtXNHuzUTRPvSDaACiE5yX3l-kbWXZd0wbUYbptV_w40-h40-c-rp-mo-br100.bin"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2022/10/ifood-logo-1024x550.png",
+      "path": "images/ifood-logo-1024x550.png"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2024/08/cropped-logo-foraster-burguer-nova-32x32.png",
+      "path": "images/cropped-logo-foraster-burguer-nova-32x32.png"
+    },
+    {
+      "url": "https://forasterburguer.com.br/wp-content/uploads/2024/08/cropped-logo-foraster-burguer-nova-192x192.png",
+      "path": "images/cropped-logo-foraster-burguer-nova-192x192.png"
+    }
+  ],
+  "failures": [],
+  "generator": "Site Code Saver v1.0.0"
+}
